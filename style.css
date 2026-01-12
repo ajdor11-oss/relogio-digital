@@ -1,0 +1,55 @@
+body {
+    background-color: #121212;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+}
+
+.clock {
+    font-size: 60px;
+    background-color: #1e1e1e;
+    padding: 20px 40px;
+    border-radius: 10px;
+    letter-spacing: 3px;
+}
+
+.date {
+    margin-top: 10px;
+    font-size: 20px;
+    color: #cccccc;
+}
+
+.buttons {
+    margin-top: 15px;
+}
+
+button {
+    margin: 5px;
+    padding: 8px 15px;
+    font-size: 14px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Tema claro */
+.light {
+    background-color: #f5f5f5;
+    color: #121212;
+}
+
+.light .clock {
+    background-color: #ffffff;
+}
+
+.light .date {
+    color: #444444;
+}
